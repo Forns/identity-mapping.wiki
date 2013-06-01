@@ -78,8 +78,11 @@ The responses are stored in a JSON object (all internal object keys are strings)
     // List of any subdomains that had "yes" answers in the crossover section, e.g.:
     Facebook: [string], // List of subdomains into which this Facebook account crossed over
     ...
-    // Another example of a general subdomain that might be in Crossover
-    3D Virtual Worlds 3: [string]
+    // Example of a general subdomain that might be in Crossover, with no defined name
+    3D Virtual Worlds 3: [string],
+    ...
+    // Example of a general subdomain that might be in Crossover, with a user defined name
+    Guild Wars 2: [string]
   }
 }
 ```
