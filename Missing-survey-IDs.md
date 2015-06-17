@@ -1,0 +1,6 @@
+Note to selves so far: the following URLs appear to represent anomalous surveys;
+i.e., despite the seemingly correct URL, no survey with the corresponding IDs
+could be found:
+
+* http://mapmyidentity.cs.lmu.edu/identitymap/556d5d33a190af6904000059
+* http://mapmyidentity.cs.lmu.edu/identitymap/557e2278a190af690400006e
